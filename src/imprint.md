@@ -36,8 +36,5 @@ permalink: /imprint/
   <h2>VAT Identification Number</h2>
   <p>DE352137494 (pursuant to § 27a Umsatzsteuergesetz)</p>
 
-  <h2>Organic Certification</h2>
-  <p>Certified by Ecocert Deutschland GmbH (DE-ÖKO-005)</p>
-
 </div>
 </main>
